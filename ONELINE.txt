@@ -1,0 +1,15 @@
+LZY HUB — VERSI GITHUB (SIAP PAKAI)
+===================================
+
+1) Utama (GitHub Raw) — tempel ke executor:
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/muhawalrajab-glitch/Lzu-hub/main/lzyhub.txt"))()
+
+2) Cadangan kalau raw.githubusercontent.com lemot/diblokir (jsDelivr, tetap dari GitHub):
+   loadstring(game:HttpGet("https://cdn.jsdelivr.net/gh/muhawalrajab-glitch/Lzu-hub@main/lzyhub.txt"))()
+
+3) Cadangan lain (raw.githack, tetap dari GitHub):
+   loadstring(game:HttpGet("https://raw.githack.com/muhawalrajab-glitch/Lzu-hub/main/lzyhub.txt"))()
+
+4) File pendukung di repo yang sama:
+   - lzyhub.txt        = payload Lzy Hub
+   - LzyHub_Loader.lua = loader (REPO sudah di-set ke muhawalrajab-glitch/Lzu-hub, ada fallback 3 link)
